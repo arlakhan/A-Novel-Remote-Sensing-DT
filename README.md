@@ -1,4 +1,5 @@
 # SDO-FLDT Simulator — UAV Remote Sensing · Urban Digital Twin · Federated-Learning Edge-Cloud
+<img width="1910" height="1003" alt="Demo" src="https://github.com/user-attachments/assets/7f6b0ecf-07ad-4da6-9bdd-42c08cbba982" />
 
 Interactive Python/Tkinter implementation of the framework in the paper
 *"A Novel Remote Sensing Unmanned Drone System for Urban Digital Twin Based on Federated Learning-Enabled Edge Cloud Networks"*.
