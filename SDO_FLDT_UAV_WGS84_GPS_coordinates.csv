@@ -1,0 +1,31 @@
+drone_id,urban_zone,gps_sensor_available,altitude_ft_agl,speed_m_s,wifi_rssi_dbm,latitude_deg,longitude_deg,storage_used_gb,coordinate_reference_system,epsg_code,coordinate_source_note
+D01,d1,Y,150,5.2,-45,24.8601,67.0012,2.1,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D02,d2,Y,200,7.0,-50,24.8605,67.002,3.8,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D03,d3,Y,120,4.8,-40,24.861,67.0005,1.5,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D04,d1,Y,180,6.2,-55,24.8602,67.0008,2.7,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D05,d2,N,210,5.5,-47,24.8608,67.0022,4.0,WGS 84,EPSG:4326,"GPS sensor marked unavailable in manuscript; coordinate retained as table-listed simulation value, not a GPS fix"
+D06,d3,Y,250,8.0,-52,24.8612,67.0015,3.3,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D07,d1,Y,100,3.9,-42,24.8603,67.0009,2.0,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D08,d2,Y,130,4.5,-46,24.8609,67.0019,2.4,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D09,d3,N,160,6.8,-49,24.8613,67.0023,3.1,WGS 84,EPSG:4326,"GPS sensor marked unavailable in manuscript; coordinate retained as table-listed simulation value, not a GPS fix"
+D10,d1,Y,175,5.1,-60,24.8606,67.0007,1.8,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D11,d2,Y,140,4.9,-53,24.8611,67.0024,3.5,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D12,d3,Y,190,7.2,-44,24.8607,67.0013,2.9,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D13,d1,N,165,5.6,-48,24.8604,67.0006,2.3,WGS 84,EPSG:4326,"GPS sensor marked unavailable in manuscript; coordinate retained as table-listed simulation value, not a GPS fix"
+D14,d2,Y,220,7.8,-50,24.8601,67.0021,4.2,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D15,d3,Y,240,6.4,-58,24.8614,67.0004,3.7,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D16,d1,Y,110,4.1,-41,24.8602,67.001,1.6,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D17,d2,Y,125,5.9,-54,24.8605,67.0025,2.8,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D18,d3,Y,135,4.7,-43,24.8615,67.0003,3.0,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D19,d1,Y,145,6.1,-56,24.8608,67.0002,2.2,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D20,d2,Y,155,5.0,-59,24.8616,67.0011,2.5,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D21,d3,N,170,7.5,-51,24.8606,67.0016,3.4,WGS 84,EPSG:4326,"GPS sensor marked unavailable in manuscript; coordinate retained as table-listed simulation value, not a GPS fix"
+D22,d1,Y,185,4.3,-46,24.8603,67.0026,1.9,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D23,d2,Y,205,6.9,-45,24.8617,67.0001,4.1,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D24,d3,Y,230,7.1,-57,24.8618,67.0009,3.2,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D25,d1,Y,260,5.8,-60,24.8609,67.0027,4.3,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D26,d2,Y,270,6.3,-52,24.8619,67.0012,3.6,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D27,d3,Y,280,5.4,-55,24.8604,67.0,2.6,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D28,d1,Y,115,3.7,-39,24.861,67.0018,1.7,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D29,d2,Y,145,4.6,-50,24.8607,67.0014,2.1,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
+D30,d3,Y,195,6.6,-48,24.8611,67.0017,3.9,WGS 84,EPSG:4326,GPS-equipped UAV; coordinate listed in manuscript simulation table
